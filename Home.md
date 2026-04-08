@@ -14,6 +14,7 @@ Member | Skills | Personal Traits | Desired Growth | Weaknesses
 Khushi | AI/ML, LLM systems, workflow automation | Thinks big picture, also detail oriented | UI/UX, Planning, Product Design, Building Iteratively | Disorganized, procrastinates
 Mia | AI/ML, system design, UX/UI, full-stack prototyping | High-agency, fast executor, strategic | Scaling systems, GTM | Perfectionist, Overthinker
 Ameya | AI/ML, UI/UX, full-stack, mobile, etc | Fast executor, initiator | Enterprise sales | Procrastinator
+Ryan | AI/ML, full-stack, workflow automation, data visualization | Product minded, adaptable, strategic | business, go to market | procrastinator 
 
 ## Team Communication
 
