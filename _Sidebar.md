@@ -1,3 +1,3 @@
 This is a sample sidebar
 
-Link to Khushi's sample page: 
+Link to Khushi's sample page: https://github.com/StanfordCS194/spr26-Team-23/wiki/Khushi-Sample-Page
