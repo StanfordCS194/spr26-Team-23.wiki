@@ -21,5 +21,6 @@ Lindsey | Image processing, Characterization, measurement, Displays and optics, 
 ## Team Communication
 
 Slack channel:
+
 Emails: 
 * sek27@stanford.edu
