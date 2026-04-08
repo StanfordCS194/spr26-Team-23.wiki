@@ -17,7 +17,7 @@ Ameya | AI/ML, UI/UX, full-stack, mobile, etc | Fast executor, initiator | Enter
 
 ## Team Communication
 
-Slack channel: team-23
+Slack channel: #team-23
 
 Emails: 
 * sek27@stanford.edu
