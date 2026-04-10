@@ -23,3 +23,4 @@ Slack channel: #team-23
 Emails: 
 * sek27@stanford.edu
 * mc0201@stanford.edu
+* ajadhav@stanford.edu
