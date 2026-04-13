@@ -24,3 +24,4 @@ Emails:
 * sek27@stanford.edu
 * mc0201@stanford.edu
 * ajadhav@stanford.edu
+* rwchan5@stanford.edu
