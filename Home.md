@@ -1,11 +1,12 @@
 Welcome to the spr26-Team-23 wiki!
 
-# Team Name and logo (TBD)
-theme music (TBD)
+# Tunnel
+
+Theme music: [BUNT., Mapei - TRIPPIN](https://youtu.be/stTb689LR_0?si=APWKbGQ4FM17A_AB)
 
 ## Our Project
 
-TBD.
+As people increasingly move to AI chatbots, companies need ways to track and improve how their products and services are mentioned and discussed by these tools. We're building Tunnel, a platform that gives companies visibility into AI-generated brand mentions and actionable insights to improve how they appear in AI responses.
 
 ## Our Team
 
