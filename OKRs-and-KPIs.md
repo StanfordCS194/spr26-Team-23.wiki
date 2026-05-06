@@ -48,12 +48,12 @@
   </tr>
   <tr>
     <td bgcolor="#d9ead3"><strong>KR1</strong></td>
-    <td bgcolor="#d9ead3">Show founders the specific AI-generated recommendation contexts where their company is winning, missing, or being replaced by competitors.</td>
+    <td bgcolor="#d9ead3">Every report surfaces ≥5 prompts labeled as win, miss, or competitor replacement, with competitors named.</td>
     <td bgcolor="#d9ead3"><strong>0.5 - On Track.</strong> The dashboard currently surfaces prompt-level results, competitor mentions, missed opportunities, and visibility insights.</td>
   </tr>
   <tr>
     <td bgcolor="#fff2cc"><strong>KR2</strong></td>
-    <td bgcolor="#fff2cc">Test each company across at least 3 prompt categories: discovery, comparison, and niche/use-case across 3 major LLMs: ChatGPT, Claude, and Gemini.</td>
+    <td bgcolor="#fff2cc">Every report tests the company across 3 prompt categories (discovery, comparison, niche/use-case) on 3 LLMs (ChatGPT, Claude, Gemini).</td>
     <td bgcolor="#fff2cc"><strong>0.3 - To Be Determined.</strong> Prompt categories are part of the product direction, but multi-model support is not yet fully built. Gemini is currently implemented for the MVP, with ChatGPT and Claude as planned extensions.</td>
   </tr>
   <tr>
@@ -78,7 +78,7 @@
   </tr>
   <tr>
     <td bgcolor="#d9ead3"><strong>KR1</strong></td>
-    <td bgcolor="#d9ead3">Include competitor gap diagnostics in every report.</td>
+    <td bgcolor="#d9ead3">Each report flags ≥3 prompts where competitors appear but the target doesn't, each paired with a recommendation</td>
     <td bgcolor="#d9ead3"><strong>0.5 - On Track.</strong> The dashboard currently shows competitor comparison and missed opportunities, but we can improve how clearly we explain the exact competitor gaps.</td>
   </tr>
   <tr>
