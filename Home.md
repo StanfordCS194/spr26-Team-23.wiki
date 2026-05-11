@@ -1,5 +1,3 @@
-Welcome to the spr26-Team-23 wiki!
-
 # Tunnel
 
 Theme music: [BUNT., Mapei - TRIPPIN](https://youtu.be/stTb689LR_0?si=APWKbGQ4FM17A_AB)
