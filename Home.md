@@ -8,6 +8,8 @@ Theme music: [BUNT., Mapei - TRIPPIN](https://youtu.be/stTb689LR_0?si=APWKbGQ4FM
 
 As people increasingly move to AI chatbots, companies need ways to track and improve how their products and services are mentioned and discussed by these tools. We're building Tunnel, a platform that gives companies visibility into AI-generated brand mentions and actionable insights to improve how they appear in AI responses.
 
+See environment set up [here](https://github.com/StanfordCS194/spr26-Team-23/blob/main/app/README.md)
+
 ## Our Team
 
 Member | Skills | Personal Traits | Desired Growth | Weaknesses
