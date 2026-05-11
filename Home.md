@@ -1,4 +1,4 @@
-![Logo](app/public/tunnel-logo.svg)
+![Logo](https://github.com/StanfordCS194/spr26-Team-23/blob/main/app/public/tunnel-logo.svg?raw=true)
 
 # Tunnel
 
