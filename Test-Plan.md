@@ -26,7 +26,7 @@ Tunnel is built for **founders, marketers, and product managers** at companies t
 
 ### Before the tester sits down
 - Navigate to `/dashboard` and click "Use Demo Data" so the Wine Find report is already loaded
-- Assign one teammate as the **silent observer** — they take notes, never answer questions
+- PostHog is tracking all tester interactions passively in the background — no observer needed
 - Have the feedback form link open on a separate device or printed sheet
 
 ---
